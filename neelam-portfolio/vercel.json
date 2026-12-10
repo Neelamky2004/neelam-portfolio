@@ -1,0 +1,8 @@
+{
+  "cleanUrls": true,
+  "redirects": [
+    { "source": "/hirval-cafe", "destination": "/#hirval-cafe", "permanent": false },
+    { "source": "/bagaan-tea", "destination": "/#bagaan-tea", "permanent": false },
+    { "source": "/sahyadri-trails", "destination": "/#sahyadri-trails", "permanent": false }
+  ]
+}
