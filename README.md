@@ -1,7 +1,8 @@
 # Neelam Kumari · Graphic Design Portfolio
 
-Graphic designer from Pune and 2026 B.Tech Computer Science graduate. This portfolio collects brand identity, packaging, poster, lettering and social media concept work themed around chai, monsoon and Pune.
+Hi, I’m Neelam, a graphic designer from Pune looking for a graphic design internship. I finished my B.Tech in Computer Science in 2026, and these are the projects I made along the way: brand identity, packaging, posters, lettering and social posts, most of them inspired by chai, monsoon and everyday Pune.
 
+**Behance:** [behance.net/neelamkumari65](https://www.behance.net/neelamkumari65)  
 **Live site:** [neelam-graphic-design-portfolio.vercel.app](https://neelam-graphic-design-portfolio.vercel.app/)  
 **Resume:** [Neelam_Kumari_Graphic_Designer_Resume.pdf](neelam-portfolio/Neelam_Kumari_Graphic_Designer_Resume.pdf)
 
@@ -45,7 +46,6 @@ The fonts used are free Google Fonts: Gloock, Special Elite, Kalam and Poppins.
 ## Tools used
 
 - **Design and motion:** Figma (layouts, vector artwork, Smart Animate prototypes), Canva
-- **Website:** single-page site deployed on Vercel
 
 ## Contact
 
@@ -53,3 +53,7 @@ The fonts used are free Google Fonts: Gloock, Special Elite, Kalam and Poppins.
 - LinkedIn: [neelamkumari1002](https://www.linkedin.com/in/neelamkumari1002/)
 - Behance: [neelamkumari65](https://www.behance.net/neelamkumari65)
 - Instagram: [@__neel_7__](https://www.instagram.com/__neel_7__/)
+
+## Credits and licence
+
+All brands shown are fictional and made up for these personal projects. Fonts are from Google Fonts and used under the SIL Open Font License. The artwork, layouts and text are © 2026 Neelam Kumari; please ask before reusing them.
