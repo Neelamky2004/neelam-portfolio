@@ -23,32 +23,29 @@ All projects are **concept projects** for fictional brands. None are client work
 
 | Preview | Project |
 |---|---|
-| <img src="neelam-portfolio/site-img/hirval-cafe-board.jpg" width="260" alt="Hirval Café"> | **Hirval Café**<br>Brand identity<br>Logo, colour palette, cup mockup, business cards<br>[Files](neelam-portfolio/design-files) |
-| <img src="neelam-portfolio/site-img/paus-specials-board.jpg" width="260" alt="Paus Specials"> | **Paus Specials**<br>Instagram series<br>4 type-only posts for Hirval’s monsoon menu<br>[Files](neelam-portfolio/design-files) |
-| <img src="neelam-portfolio/site-img/bagaan-tea-board.jpg" width="260" alt="Bagaan Tea Co."> | **Bagaan Tea Co.**<br>Packaging<br>3 tea tins, wrap-around label artwork, shelf mockup<br>[Files](neelam-portfolio/design-files) |
-| <img src="neelam-portfolio/site-img/rimjhim-live-board.jpg" width="260" alt="Rimjhim Live"> | **Rimjhim Live**<br>Gig poster<br>Poster and ticket<br>[Files](neelam-portfolio/design-files) |
-| <img src="neelam-portfolio/site-img/akshar-board.jpg" width="260" alt="Akshar"> | **Akshar**<br>Devanagari lettering<br>4 Marathi word posters<br>[Files](neelam-portfolio/design-files) |
-| <img src="neelam-portfolio/site-img/mauli-amruttulya-board.jpg" width="260" alt="Mauli Amruttulya"> | **Mauli Amruttulya**<br>Menu design<br>Bilingual tea stall menu<br>[Files](neelam-portfolio/design-files) |
-| <img src="neelam-portfolio/site-img/puneri-patya-stickers-board.jpg" width="260" alt="Puneri Patya Stickers"> | **Puneri Patya Stickers**<br>Sticker set<br>6 die-cut stickers<br>[Files](neelam-portfolio/design-files) |
-| <img src="neelam-portfolio/site-img/wada-board.jpg" width="260" alt="Wada"> | **Wada**<br>Book cover<br>Cover for an imagined Marathi novel<br>[Files](neelam-portfolio/design-files) |
-| <img src="neelam-portfolio/site-img/night-shift-board.jpg" width="260" alt="Night Shift"> | **Night Shift**<br>Album artwork<br>Album cover and vinyl<br>[Files](neelam-portfolio/design-files) |
-| <img src="neelam-portfolio/site-img/chhaya-talkies-board.jpg" width="260" alt="Chhaya Talkies"> | **Chhaya Talkies**<br>Cinema rebrand<br>Marquee sign and ticket<br>[Files](neelam-portfolio/design-files) |
-| <img src="neelam-portfolio/site-img/chai-radio-board.jpg" width="260" alt="Chai Radio"> | **Chai Radio**<br>Music player UI<br>Radio-style player interface<br>[Files](neelam-portfolio/design-files) |
-| <img src="neelam-portfolio/site-img/sahyadri-trails-board.jpg" width="260" alt="Sahyadri Trails"> | **Sahyadri Trails**<br>Travel postcards<br>3 postcards, fronts and backs<br>[Files](neelam-portfolio/design-files) |
+| <img src="neelam-portfolio/site-img/hirval-cafe-board.jpg" width="260" alt="Hirval Café"> | **Hirval Café**<br>Brand identity<br>Logo, colour palette, cup mockup, business cards<br>[Figma file](https://www.figma.com/design/pqbfMeqtzZ4Fi69QGSh7XK/) |
+| <img src="neelam-portfolio/site-img/paus-specials-board.jpg" width="260" alt="Paus Specials"> | **Paus Specials**<br>Instagram series<br>4 type-only posts for Hirval’s monsoon menu<br>[Figma file](https://www.figma.com/design/zLvuooEgAWPKhdbbY6K3A9/) |
+| <img src="neelam-portfolio/site-img/bagaan-tea-board.jpg" width="260" alt="Bagaan Tea Co."> | **Bagaan Tea Co.**<br>Packaging<br>3 tea tins, wrap-around label artwork, shelf mockup<br>[Figma file](https://www.figma.com/design/FPXuqfj4cmMvqTB06nGBIv/) |
+| <img src="neelam-portfolio/site-img/rimjhim-live-board.jpg" width="260" alt="Rimjhim Live"> | **Rimjhim Live**<br>Gig poster<br>Poster and ticket<br>[Figma file](https://www.figma.com/design/fJb24N0bDZrm2yemhzrwtX/) |
+| <img src="neelam-portfolio/site-img/akshar-board.jpg" width="260" alt="Akshar"> | **Akshar**<br>Devanagari lettering<br>4 Marathi word posters<br>[Figma file](https://www.figma.com/design/QcB3DpLgzUNZsr2gAU7gAk/) |
+| <img src="neelam-portfolio/site-img/mauli-amruttulya-board.jpg" width="260" alt="Mauli Amruttulya"> | **Mauli Amruttulya**<br>Menu design<br>Bilingual tea stall menu<br>[Figma file](https://www.figma.com/design/DJMfsyOmw2OW9wyICRh11Q/) |
+| <img src="neelam-portfolio/site-img/puneri-patya-stickers-board.jpg" width="260" alt="Puneri Patya Stickers"> | **Puneri Patya Stickers**<br>Sticker set<br>6 die-cut stickers<br>[Figma file](https://www.figma.com/design/kP7dfy9wY1SXPzHYRMKBtn/) |
+| <img src="neelam-portfolio/site-img/wada-board.jpg" width="260" alt="Wada"> | **Wada**<br>Book cover<br>Cover for an imagined Marathi novel<br>[Figma file](https://www.figma.com/design/hP0GSxjjWRrpgWcwtaMm1J/) |
+| <img src="neelam-portfolio/site-img/night-shift-board.jpg" width="260" alt="Night Shift"> | **Night Shift**<br>Album artwork<br>Album cover and vinyl<br>[Figma file](https://www.figma.com/design/qQDI4x3R0xLWSug4zpG6YF/) · [Play motion](https://www.figma.com/proto/unRpTfzSRsNalp9uqpGByo/) |
+| <img src="neelam-portfolio/site-img/chhaya-talkies-board.jpg" width="260" alt="Chhaya Talkies"> | **Chhaya Talkies**<br>Cinema rebrand<br>Marquee sign and ticket<br>[Figma file](https://www.figma.com/design/Yv3iMMcM5FGscFxykEvlhd/) · [Play motion](https://www.figma.com/proto/Nh5llQbRUH81EomgPrXAz0/) |
+| <img src="neelam-portfolio/site-img/chai-radio-board.jpg" width="260" alt="Chai Radio"> | **Chai Radio**<br>Music player UI<br>Radio-style player interface<br>[Figma file](https://www.figma.com/design/snPlkmHU3iZhexe367pwSI/) · [Play motion](https://www.figma.com/proto/snPlkmHU3iZhexe367pwSI/) |
+| <img src="neelam-portfolio/site-img/sahyadri-trails-board.jpg" width="260" alt="Sahyadri Trails"> | **Sahyadri Trails**<br>Travel postcards<br>3 postcards, fronts and backs<br>[Figma file](https://www.figma.com/design/Vwi4XRDJ86EUBKYXheW218/) |
 
-## Design files
+## Source files
 
-The [`design-files/`](neelam-portfolio/design-files) folder holds, for every project (files start with the project name):
+Every project is a fully editable **Figma** file (live text, separate vector shapes, editable colours and layout). Motion pieces (Chai Radio, Night Shift, Chhaya Talkies) are Figma prototypes built with Smart Animate; open them with the **Play** links above.
 
-- an **editable SVG** (real text, named layers: background, text, palette, artwork) that opens in Figma, Illustrator, Inkscape or Photopea
-- a **PNG** export (1600 px) and a **PDF** board
-
-The font files are in the same folder: Gloock, Special Elite, Kalam, Poppins. Install them before editing so the text renders correctly.
+The fonts used are free Google Fonts: Gloock, Special Elite, Kalam and Poppins.
 
 ## Tools used
 
-- **Designs:** hand-built SVG vector artwork, exported to PNG and PDF with rsvg-convert
-- **Website:** HTML, CSS and JavaScript in a single page, deployed on Vercel
+- **Design and motion:** Figma (layouts, vector artwork, Smart Animate prototypes), Canva
+- **Website:** single-page site deployed on Vercel
 
 ## Contact
 
