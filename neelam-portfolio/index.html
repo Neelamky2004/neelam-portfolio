@@ -425,18 +425,22 @@ footer{padding-block:26px 40px;color:var(--dim);font-size:14px}
 .pv{position:absolute;inset:0;width:100%;height:100%;visibility:hidden;z-index:1}
 .pv.on{visibility:visible}
 .pv img{width:100%;height:100%;object-fit:cover;display:block}
-.pv.cv{z-index:3}
-.pv.pop.on{animation:pburst .9s cubic-bezier(.2,.8,.2,1) both;z-index:2}
+.pv.cv{z-index:6}
+.pv.geo.on{animation:geoin 1s cubic-bezier(.7,0,.2,1) both}
+@keyframes geoin{0%{clip-path:polygon(50% 50%,50% 50%,50% 50%,50% 50%)}40%{clip-path:polygon(50% -10%,110% 60%,30% 110%,-10% 30%)}100%{clip-path:polygon(-60% -60%,160% -60%,160% 160%,-60% 160%)}}
+.pv.geo.on img{animation:geoimg 1.2s cubic-bezier(.2,.8,.2,1) both}
+@keyframes geoimg{from{transform:scale(1.12) rotate(4deg)}}
+.pv.pop{z-index:2}.pv.pop.on{animation:pburst .9s cubic-bezier(.2,.8,.2,1) both}
 @keyframes pburst{from{clip-path:circle(0% at 82% 14%)}to{clip-path:circle(140% at 82% 14%)}}
 .pv.pop.on img{animation:popin 1.2s cubic-bezier(.2,.8,.2,1) both}
 @keyframes popin{from{transform:scale(1.18) rotate(-4deg)}}
-.pv.doodle{z-index:2}
-.pv.doodle i{position:absolute;left:0;right:0;height:16.7%;background:url(site-img/hero/doodle.jpg) 0 0/100% 600% no-repeat}
-.pv.doodle i:nth-child(1){top:0;background-position:0 0}.pv.doodle i:nth-child(2){top:16.66%;background-position:0 20%}.pv.doodle i:nth-child(3){top:33.33%;background-position:0 40%}.pv.doodle i:nth-child(4){top:50%;background-position:0 60%}.pv.doodle i:nth-child(5){top:66.66%;background-position:0 80%}.pv.doodle i:nth-child(6){top:83.33%;background-position:0 100%;height:16.8%}
-.pv.doodle.on i{animation:dslide .7s cubic-bezier(.3,.9,.3,1) both}
-.pv.doodle.on i:nth-child(odd){animation-name:dslideR}
-.pv.doodle.on i:nth-child(2){animation-delay:.08s}.pv.doodle.on i:nth-child(3){animation-delay:.16s}.pv.doodle.on i:nth-child(4){animation-delay:.24s}.pv.doodle.on i:nth-child(5){animation-delay:.32s}.pv.doodle.on i:nth-child(6){animation-delay:.4s}
-@keyframes dslide{from{transform:translateX(-102%)}}@keyframes dslideR{from{transform:translateX(102%)}}
+.pv.cartoon{z-index:3}.pv.cartoon.on{animation:cpop .8s cubic-bezier(.3,1.4,.5,1) both}
+@keyframes cpop{0%{clip-path:circle(0% at 50% 40%);transform:scale(.9)}100%{clip-path:circle(120% at 50% 40%);transform:none}}
+.pv.ink{z-index:4}.pv.ink.on img{animation:inkwipe 1.6s cubic-bezier(.5,0,.4,1) both}
+@keyframes inkwipe{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0 0 0 0)}}
+.pv.ink .pen{position:absolute;left:0;right:0;top:0;height:3px;background:#1d1620;box-shadow:0 0 0 1px #fbf7ee;opacity:0}
+.pv.ink.on .pen{animation:penmove 1.6s cubic-bezier(.5,0,.4,1) both}
+@keyframes penmove{0%{top:0;opacity:1}95%{opacity:1}100%{top:100%;opacity:0}}
 .ppause{position:absolute;right:8px;top:8px;width:30px;height:30px;border-radius:50%;border:0;background:#1b2a2acc;cursor:pointer;display:grid;place-items:center;opacity:.75;z-index:50;transition:opacity .2s}
 .ppause:hover,.ppause:focus-visible{opacity:1;outline:2px solid #ffb627;outline-offset:1px}
 .ppause i{width:9px;height:11px;border-left:3px solid #fff;border-right:3px solid #fff}
@@ -479,7 +483,7 @@ footer{padding-block:26px 40px;color:var(--dim);font-size:14px}
 
 <section class="intro" id="intro">
 <div class="in">
-<div class="pinwrap"><span class="hindi" lang="hi">नीलम</span><figure class="pin" style="margin:0"><div class="pframe" id="pframe"><img src="site-img/hero/photo.jpg" width="720" height="900" alt="Neelam smiling, with two thin braids"><canvas class="pv cv" width="720" height="900" aria-hidden="true"></canvas><div class="pv pop" aria-hidden="true"><img src="site-img/hero/pop.jpg" alt=""></div><div class="pv doodle" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div><button type="button" class="ppause" id="ppause" aria-pressed="false" aria-label="Pause photo animation"><i></i></button></div><span>hi, I’m Neelam</span><div class="sticker">hi from<br>Pune</div></figure></div>
+<div class="pinwrap"><span class="hindi" lang="hi">नीलम</span><figure class="pin" style="margin:0"><div class="pframe" id="pframe"><img src="site-img/hero/photo.jpg" width="720" height="900" alt="Neelam smiling, with two thin braids"><div class="pv geo" aria-hidden="true"><img src="site-img/hero/geo.jpg" alt=""></div><div class="pv pop" aria-hidden="true"><img src="site-img/hero/pop.jpg" alt=""></div><div class="pv cartoon" aria-hidden="true"><img src="site-img/hero/cartoon.jpg" alt=""></div><div class="pv ink" aria-hidden="true"><img src="site-img/hero/ink.jpg" alt=""><span class="pen"></span></div><canvas class="pv cv" width="720" height="900" aria-hidden="true"></canvas><button type="button" class="ppause" id="ppause" aria-pressed="false" aria-label="Pause photo animation"><i></i></button></div><span>hi, I’m Neelam</span><div class="sticker">hi from<br>Pune</div></figure></div>
 <div>
 <p class="lab">introduction</p>
 <h2>Neelam Kumari</h2>
@@ -853,34 +857,25 @@ addEventListener('hashchange',fromHash);
 
 
 <script>{const f=document.getElementById('pframe');if(f&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
-const W=720,H=900,cv=f.querySelector('canvas'),x=cv.getContext('2d'),pop=f.querySelector('.pv.pop'),dood=f.querySelector('.pv.doodle'),pb=document.getElementById('ppause');
+const W=720,H=900,cv=f.querySelector('canvas'),x=cv.getContext('2d'),pb=document.getElementById('ppause');
+const L={};f.querySelectorAll('.pv:not(.cv)').forEach(p=>L[p.classList[1]]=p);
 const load=src=>new Promise(r=>{const i=new Image();i.onload=()=>r(i);i.onerror=()=>r(null);i.src=src});
 const off=document.createElement('canvas'),ox=off.getContext('2d');
-let SK=null,IM={},paused=false,vis=true,clock=0,last=0,cycleStart=0;
-const T=[['photo',3200],['sketch',3800],['pop',3000],['doodle',3000],['pixel',3400]];const TOT=T.reduce((a,b)=>a+b[1],0);
+const T=[['photo',3000],['geo',2900],['pop',2900],['cartoon',2900],['ink',3100],['pixel',3300]];const TOT=T.reduce((a,b)=>a+b[1],0);
+let IM={},paused=false,vis=true,clock=0,last=0,cur='';
 function pix(img,b){b=Math.max(1,Math.round(b));const w=Math.ceil(W/b),h=Math.ceil(H/b);off.width=w;off.height=h;ox.imageSmoothingEnabled=true;ox.drawImage(img,0,0,w,h);x.imageSmoothingEnabled=false;x.drawImage(off,0,0,w,h,0,0,w*b,h*b)}
-function paper(){x.fillStyle='#faf3e6';x.fillRect(0,0,W,H);x.fillStyle='rgba(120,90,60,.05)';for(let i=0;i<600;i++){x.fillRect((i*137)%W,(i*311)%H,2,2)}}
-function drawSketch(p){paper();const s=SK.s,n=s.length,k=Math.floor(n*Math.min(1,p/0.8));x.lineCap='round';
- const pp=SK.p,np_=pp.length,kp=Math.floor(np_*Math.min(1,p/0.45));x.lineWidth=2.2;x.globalAlpha=.95;
- for(let i=0;i<kp;i++){const q=pp[i];x.strokeStyle=SK.pal[q[0]];x.beginPath();x.moveTo(q[1],q[2]);for(let j=3;j<q.length;j+=2)x.lineTo(q[j],q[j+1]);x.stroke()}
- x.lineWidth=3.4;x.globalAlpha=.82;for(let i=0;i<k;i++){const q=s[i];x.strokeStyle=SK.pal[q[4]];x.beginPath();x.moveTo(q[0],q[1]);x.lineTo(q[2],q[3]);x.stroke()}
- x.globalAlpha=1;if(p<.8&&k<n){const q=s[Math.max(0,k-1)];x.fillStyle='#1b2a2a';x.beginPath();x.arc(q[2],q[3],7,0,7);x.fill()}}
-function pixelArt(){x.imageSmoothingEnabled=false;x.drawImage(IM.pixel,0,0,W,H)}
+function sprite(){x.imageSmoothingEnabled=false;x.drawImage(IM.pixel,0,0,W,H)}
+function enter(k){Object.entries(L).forEach(([n,el])=>{if(n!==k)return;el.classList.remove('on');void el.offsetWidth;el.classList.add('on')});
+ const order=T.map(t=>t[0]);const i=order.indexOf(k);setTimeout(()=>{if(cur!==k)return;Object.entries(L).forEach(([n,el])=>{if(n!==k)el.classList.remove('on')})},1700)}
 function frame(t){const ph=t%TOT;let acc=0,i=0;for(;i<T.length;i++){if(ph<acc+T[i][1])break;acc+=T[i][1]}const k=T[i][0],lt=ph-acc;
- pop.classList.toggle('on',k==='pop'||(k==='doodle'&&lt<1200));
- if(k==='pop'&&!pop.dataset.r){pop.dataset.r=1;pop.classList.remove('on');void pop.offsetWidth;pop.classList.add('on')}if(k!=='pop')delete pop.dataset.r;
- if(k==='doodle'&&!dood.dataset.r){dood.dataset.r=1;dood.classList.remove('on');void dood.offsetWidth;dood.classList.add('on')}
- if(k!=='doodle'&&!(k==='pixel'))dood.classList.remove('on'),delete dood.dataset.r;
- let showCv=false;
- if(k==='photo'&&lt<900){showCv=true;const b=24*Math.pow(1-lt/900,2);pix(IM.photo,b)}           // pixels resolve into photo
- else if(k==='sketch'){showCv=true;const p=lt/(T[1][1]);if(lt<500){drawSketch(0);x.globalAlpha=1-lt/500;x.drawImage(IM.photo,0,0,W,H);x.globalAlpha=1}else drawSketch((lt-500)/2600)}
- else if(k==='pixel'){showCv=true;if(lt<700){pix(IM.doodle,2+22*(lt/700))}else if(lt<1300){pix(IM.doodle,24);const q=(lt-700)/600;x.save();x.beginPath();const r=Math.hypot(W,H)*q;for(let yy=0;yy<H;yy+=36)for(let xx=0;xx<W;xx+=36){if(Math.hypot(xx-W/2,yy-H*.4)<r)x.rect(xx,yy,36,36)}x.clip();pixelArt();x.restore()}else if(lt>T[4][1]-500){pixelArt()}else pixelArt()}
- if(k==='pixel'&&lt>T[4][1]-1){}
- if(k==='doodle'||k==='pixel'){} 
- cv.classList.toggle('on',showCv);if(k==='pixel')dood.classList.toggle('on',lt<700)}
+ if(k!==cur){cur=k;if(L[k])enter(k);if(k==='photo')setTimeout(()=>{if(cur==='photo')Object.values(L).forEach(el=>el.classList.remove('on'))},950)}
+ let show=false;
+ if(k==='photo'&&lt<900){show=true;pix(IM.photo,24*Math.pow(1-lt/900,2))}
+ else if(k==='pixel'){show=true;if(lt<650)pix(IM.ink,2+22*(lt/650));else if(lt<1250){pix(IM.ink,24);const q=(lt-650)/600,r=Math.hypot(W,H)*q;x.save();x.beginPath();for(let yy=0;yy<H;yy+=45)for(let xx=0;xx<W;xx+=45)if(Math.hypot(xx-W/2,yy-H*.4)<r)x.rect(xx,yy,45,45);x.clip();sprite();x.restore()}else sprite()}
+ cv.classList.toggle('on',show);if(k==='pixel'&&lt>1300)L.ink.classList.remove('on')}
 function tick(t){const dt=last?Math.min(100,t-last):0;last=t;if(!paused&&vis){clock+=dt;frame(clock)}requestAnimationFrame(tick)}
 pb.onclick=()=>{paused=!paused;f.classList.toggle('paused',paused);pb.setAttribute('aria-pressed',paused);pb.setAttribute('aria-label',paused?'Play photo animation':'Pause photo animation')};
 new IntersectionObserver(e=>{vis=e[0].isIntersecting},{threshold:.2}).observe(f);
-Promise.all([load('site-img/hero/photo.jpg'),load('site-img/hero/pixel.png'),load('site-img/hero/doodle.jpg'),load('site-img/hero/pop.jpg'),fetch('site-img/hero/sketch.json').then(r=>r.json()).catch(()=>null)]).then(([a,b,c,d,e])=>{if(!a||!b||!c||!e)return;IM={photo:a,pixel:b,doodle:c};SK=e;clock=0;requestAnimationFrame(tick)});
+Promise.all(['photo.jpg','pixel.png','ink.jpg','geo.jpg','pop.jpg','cartoon.jpg'].map(n=>load('site-img/hero/'+n))).then(([a,b,c])=>{if(!a||!b||!c)return;IM={photo:a,pixel:b,ink:c};requestAnimationFrame(tick)});
 }}</script>
 </body></html>
